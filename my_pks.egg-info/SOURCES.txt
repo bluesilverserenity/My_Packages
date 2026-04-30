@@ -1,0 +1,8 @@
+setup.py
+my_pks/__init__.py
+my_pks/numbers.py
+my_pks/strings.py
+my_pks.egg-info/PKG-INFO
+my_pks.egg-info/SOURCES.txt
+my_pks.egg-info/dependency_links.txt
+my_pks.egg-info/top_level.txt

@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: my_pks
+Version: 1.0.0
+Summary: My personal utility library
+Author: Serenity
+Dynamic: author
+Dynamic: summary
